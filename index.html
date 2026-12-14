@@ -1,72 +1,61 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Gutterwick · The Sealed Records</title>
-<meta name="description" content="The archive of Gutterwick: the history of Warhammer 40,000 told in order, and the Savant's free Addenda for every record.">
-<meta property="og:title" content="Gutterwick · The Sealed Records">
-<meta property="og:description" content="Free Addenda for every record of The Chronicle. Read them before the candle gutters.">
-<meta property="og:image" content="https://gutterwick.github.io/c002_portada.jpg">
-<link rel="icon" href="favicon.png">
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gutterwick: Warhammer 40,000, told in order</title>
+<meta name="description" content="The history of Warhammer 40,000, told in order from the beginning. Watch the episodes and download the free book that goes with each one.">
+<meta property="og:title" content="Gutterwick: Warhammer 40,000, told in order"><meta property="og:description" content="Every episode comes with a free book: the notes the narrator does not read aloud.">
+<meta property="og:type" content="website"><meta property="og:url" content="https://gutterwick.github.io/"><meta property="og:image" content="https://gutterwick.github.io/compartir.jpg"><meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://gutterwick.github.io/"><link rel="icon" href="favicon.png"><meta name="theme-color" content="#120907">
 <style>
-@font-face{font-family:G;src:url(GrenzeGotisch.ttf)}@font-face{font-family:Fe;src:url(IMFellEnglish.ttf)}@font-face{font-family:Ci;src:url(Cinzel.ttf)}
-*{box-sizing:border-box}html{background:#17140F;overflow-x:hidden}img{max-width:100%}
-body{margin:0;color:#17140F;font:18px/1.55 Fe,Georgia,serif;background:#17140F}
-.cab{display:block;max-width:none;width:calc(100% + 56px);margin:-36px -28px 10px;border-bottom:3px solid #2b2118}
-main{max-width:900px;margin:24px auto;overflow:hidden;padding:36px 28px 60px;background:url(papel.jpg) center/cover;box-shadow:0 0 0 6px #2b2118}
-.sello{font:600 12px Ci;letter-spacing:4px;color:#7D1610;text-align:center;margin:8px 0 18px}
-h1{font:700 62px/1 G;text-align:center;margin:0}
-.lema{text-align:center;font-style:italic;margin:6px 0 26px;color:#3f3326}
-.nota{font-style:italic;color:#5a4630;text-align:center;max-width:620px;margin:0 auto 34px}
-.registro{display:grid;grid-template-columns:260px 1fr;gap:28px;align-items:start;border-top:2px solid #8a6f4a;padding-top:26px}
-.registro img{width:100%;border:2px solid #17140F;box-shadow:3px 4px 0 #9A8A63}
-h2{font:700 34px/1.05 G;margin:0 0 4px}h2 span{color:#7D1610}
-.sub{font:600 12px Ci;letter-spacing:3px;color:#5a4630;margin-bottom:12px}
-.botones{display:flex;flex-wrap:wrap;gap:12px;margin-top:16px}.boton{display:inline-block;padding:12px 20px;background:#7D1610;color:#F1E4C8;text-decoration:none;font:600 13px Ci;letter-spacing:3px;border:2px solid #3c0a07;box-shadow:2px 3px 0 #3c0a07}
-.boton.otro{background:#E3D6B3;color:#17140F;border-color:#8a7656;box-shadow:2px 3px 0 #8a7656}
-.prox{text-align:center;margin-top:34px;border-top:2px solid #8a6f4a;padding-top:20px;color:#5a4630}
-.prox b{font:700 26px G;color:#17140F}
-.pie{margin-top:44px;font-size:13px;color:#5a4630;text-align:center}
-.pensamiento{font:600 11px Ci;letter-spacing:3px;color:#7D1610;text-align:center;margin-top:26px}
-.selloimg{display:block;width:170px;margin:-6px auto 6px}
-@media(max-width:700px){main{margin:0;padding:24px 16px 40px}.cab{width:calc(100% + 32px);margin:-24px -16px 8px}.registro{grid-template-columns:1fr}.registro img{max-width:260px;display:block;margin:0 auto}h1{font-size:40px}.sello{letter-spacing:2px;font-size:10px}body{font-size:17px}}
-</style>
-</head>
-<body>
+@font-face{font-family:Grenze;src:url(GrenzeGotisch.ttf);font-weight:100 900;font-display:swap}
+@font-face{font-family:Fell;src:url(IMFellEnglish.ttf);font-display:swap}
+:root{--tinta:#120907;--hueso:#EBDDB8;--oro:#E2A53A;--brasa:#B23A16;--hoja:#E4D6B0}
+*{box-sizing:border-box} html{background:var(--tinta)} body{margin:0;color:var(--hueso);font:1.25rem/1.55 Fell,Georgia,serif;-webkit-font-smoothing:antialiased}
+img{display:block;width:100%;height:auto} p{margin:0 0 1.1em;max-width:34em;text-wrap:pretty}
+h1,h2,h3{font-family:Grenze,serif;margin:0;line-height:.95;text-wrap:balance;font-weight:600}
+h2{font-size:clamp(2.3rem,6vw,4rem)} a{color:inherit} :focus-visible{outline:3px solid var(--oro);outline-offset:4px}
+.ancho{width:min(1120px,100% - 2.5rem);margin-inline:auto}
+.boton{display:inline-block;font:600 1.4rem/1 Grenze,serif;text-decoration:none;padding:.72em 1.15em .8em;background:var(--oro);color:#1a0c05;clip-path:polygon(1.5% 4%,99% 0,100% 93%,2% 100%,0 52%)}
+.boton:hover{background:#F4C05E} .boton.hueco{background:rgba(235,221,184,.16);color:var(--hueso)} .boton.hueco:hover{background:rgba(235,221,184,.28)}
+.botones{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.6rem}
+/* portada: el dibujo manda; el suelo negro del fotograma se funde con la página */
+.portada{position:relative} .portada .luz{position:absolute;inset:auto 0 0;height:34%;background:linear-gradient(transparent,var(--tinta))}
+.portada .texto{position:relative;margin-top:clamp(-9rem,-9vw,-3rem);display:grid;grid-template-columns:1.15fr 1fr;gap:1rem 4rem;align-items:end;padding-bottom:clamp(3.5rem,8vw,7rem)}
+h1{font-size:clamp(4.4rem,14.5vw,11rem);font-weight:700;letter-spacing:-.015em;margin-left:-.04em} .lema{font-size:clamp(1.35rem,2.4vw,1.75rem);line-height:1.35;margin:.6rem 0 0}
+.nuevo h2{font-size:clamp(1.9rem,3.6vw,2.6rem);margin-bottom:.35em;color:var(--oro)}
+/* el libro */
+.vela{position:relative;margin-top:clamp(1rem,4vw,3rem)} .vela img{max-height:640px;object-fit:cover;object-position:50% 85%} .vela::after{content:"";position:absolute;inset:0;background:linear-gradient(var(--tinta),transparent 35% 70%,var(--tinta))}
+.libro .ancho{padding:clamp(2.5rem,6vw,5rem) 0;display:grid;grid-template-columns:1fr 1.15fr;gap:clamp(2rem,6vw,5rem);align-items:center}
+.libro h2{margin-bottom:.5em} .hojas{position:relative;aspect-ratio:1.12}
+.hojas img{position:absolute;width:46%;box-shadow:0 0 0 2px #120907,0 14px 30px rgba(0,0,0,.55);transition:transform .25s ease}
+.hojas img:nth-child(1){left:0;top:12%;transform:rotate(-7deg)} .hojas img:nth-child(2){left:27%;top:3%;transform:rotate(-1.5deg)} .hojas img:nth-child(3){left:53%;top:14%;transform:rotate(6deg)}
+.hojas:hover img:nth-child(1){transform:translateX(-5%) rotate(-10deg)} .hojas:hover img:nth-child(3){transform:translateX(5%) rotate(9deg)}
+/* la crónica: cada episodio en el color de su propio mundo */
+.cronica>h2{padding:clamp(3rem,7vw,6rem) 0 clamp(2rem,4vw,3rem)}
+.ep{background:var(--c);padding:clamp(2.5rem,6vw,5rem) 0;clip-path:polygon(0 1.6%,38% 0,71% 1.9%,100% .4%,100% 98.6%,64% 100%,27% 98.2%,0 99.6%);margin-bottom:-.6%}
+.ep .ancho{display:grid;grid-template-columns:1.55fr 1fr;gap:clamp(1.5rem,4vw,3.5rem);align-items:center} .ep:nth-of-type(even) .ancho{grid-template-columns:1fr 1.55fr} .ep:nth-of-type(even) .vineta{order:2}
+.vineta{display:block;background:#0c0605;padding:7px;clip-path:polygon(.6% 1.4%,99.2% 0,100% 98.4%,1% 100%)} .vineta img{clip-path:polygon(.4% 1%,99.4% .2%,99.8% 98.8%,.8% 99.6%)}
+.ep h3{font-size:clamp(2.2rem,4.4vw,3.2rem);margin-bottom:.45em} .num{display:block;font-size:1.3rem;font-weight:400;margin-bottom:.35rem;opacity:.85}
+footer{padding:1.5rem 0 3rem;font-size:1rem;color:#B9A884} footer p{max-width:46em}
+@media(max-width:780px){body{font-size:1.2rem} .portada .texto,.libro .ancho,.ep .ancho,.ep:nth-of-type(even) .ancho{grid-template-columns:1fr} .ep:nth-of-type(even) .vineta{order:0} .portada .texto{margin-top:-5.5rem} .nuevo{margin-top:1.6rem} .boton{font-size:1.35rem} .ep{clip-path:polygon(0 .5%,45% 0,100% .8%,100% 99.4%,55% 100%,0 99.2%)}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style></head><body>
+<header class="portada">
+<div style="position:relative"><picture><source media="(max-width:780px)" srcset="portada_movil.webp" width="1100" height="1289"><img src="portada.webp" width="2200" height="1238" alt="A king, very small, stands before a god of death with a scythe and two gods made of fire." fetchpriority="high"></picture><div class="luz"></div></div>
+<div class="ancho texto"><div><h1>Gutterwick</h1><p class="lema">The history of Warhammer 40,000, told in order, from the beginning.</p></div>
+<div class="nuevo"><h2>New: why the Necrons have no souls</h2><p>Their own sun was killing them, and there was something alive inside it. They built it a body.</p><div class="botones"><a class="boton " href="https://youtu.be/9lssxsD-n_c">Watch episode 2</a><a class="boton hueco" href="#book">Get the free book</a></div></div></div>
+</header>
 <main>
-<img class="cab" src="cabecera.jpg" alt="Gutterwick: grimdark lore, told in order">
-<div class="sello">+++ ORDO XENOS · ARCHIVUM SIGILLATUM · TERRA +++</div>
-<h1>The Sealed Records</h1>
-<p class="lema">read before the candle gutters</p>
-<p class="nota">The Chronicle tells the history of Warhammer 40,000 in order, one sealed record at a time. For every record, the Savant leaves his Addenda: the notes in the margins, the things that did not fit in the reading. They are free. Take them, and do not repeat them aloud.</p>
-
-<div class="registro">
-  <img src="c002_portada.jpg" alt="Addenda to Record C-002, cover">
-  <div>
-    <div class="sub">RECORD 002 · THE FIRST ONES</div>
-    <h2><span>C-002.</span> The Star Gods</h2>
-    <p>What drank the stars, the two accounts of how it was found, the body they built for it, the Jackal and his shadow, the one who built the furnaces, those who were carried, what the metal kept, and a page struck out again.</p>
-    <div class="botones"><a class="boton" href="Addenda_C-002.pdf" download>DOWNLOAD THE ADDENDA · PDF</a>
-    <a class="boton otro" href="https://youtu.be/9lssxsD-n_c">WATCH THE RECORD</a></div>
-  </div>
-</div>
-
-<div class="registro" style="margin-top:34px">
-  <img src="c001_portada.jpg" alt="Addenda to Record C-001, cover">
-  <div>
-    <div class="sub">RECORD 001 · THE FIRST ONES</div>
-    <h2><span>C-001.</span> The Race That Begged to Live</h2>
-    <p>The Necrontyr before the metal: the rite of every morning, their cities of the dead, the Silent King, the torch-ships, the weapons of the houses, the Halo Stars, and a page the Inquisition did not want you to see.</p>
-    <div class="botones"><a class="boton" href="Addenda_C-001.pdf" download>DOWNLOAD THE ADDENDA · PDF</a>
-    <a class="boton otro" href="https://youtu.be/w-Tp2L7YxZ8">WATCH THE RECORD</a></div>
-  </div>
-</div>
-
-<div class="prox"><b>Next record · C-003 · The War in Heaven</b><br>Sealed. It will be opened when no one is listening.</div>
-<img class="selloimg" src="sello.png" alt="">
-<div class="pensamiento">+++ THOUGHT FOR THE DAY: A RECORD UNREAD IS A RECORD KEPT SAFE +++</div>
-<p class="pie">Unofficial fan work, made by fans for fans. Not endorsed by Games Workshop. Warhammer 40,000 and all associated names are trademarks of Games Workshop Ltd. Free to share as it is; please do not sell it.</p>
+<section class="libro" id="book"><div class="ancho"><div><h2>There is a book for every episode</h2>
+<p>The narrator keeps notes he does not read aloud. When an episode ends, he leaves them here. He calls them Addenda, which is Latin for things that still have to be added.</p>
+<p>The one for episode 2 has eleven pages: how the star gods were found, who built the furnaces, what became of the people who refused. One page has been struck out.</p>
+<p>They are free. You do not have to sign up for anything.</p>
+<div class="botones"><a class="boton" href="Addenda_C-002.pdf" download>Download the book (PDF, 9 MB)</a></div></div>
+<div class="hojas"><img src="libro2_4.webp" width="560" height="795" loading="lazy" alt="A page about the Nightbringer, with notes in the margin"><img src="libro2_0.webp" width="560" height="795" loading="lazy" alt="Cover of the Addenda to episode 2, a god inside a red star"><img src="libro2_5.webp" width="560" height="795" loading="lazy" alt="A page about the Deceiver and his jackal shadow"></div></div></section>
+<div class="cronica"><h2 class="ancho">Start at the beginning</h2>
+<section class="ep" style="--c:#4A3B2C"><div class="ancho"><a class="vineta" href="https://youtu.be/w-Tp2L7YxZ8"><img src="ep1.webp" width="1500" height="844" loading="lazy" alt="A Necrontyr woman and her son, in the street of their city"></a><div><h3><span class="num">Episode 1</span>The Race That Begged to Live</h3><p>The Necrontyr were born sick and buried young. They asked the oldest people in the galaxy for more time. The answer was no.</p><div class="botones"><a class="boton " href="https://youtu.be/w-Tp2L7YxZ8">Watch episode 1</a><a class="boton hueco" href="Addenda_C-001.pdf" download>Its book (PDF, 7 MB)</a></div></div></div></section>
+<section class="ep" style="--c:#5A1C0E"><div class="ancho"><a class="vineta" href="https://youtu.be/9lssxsD-n_c"><img src="ep2.webp" width="1500" height="844" loading="lazy" alt="The Deceiver, golden and smiling, makes his offer to the Silent King"></a><div><h3><span class="num">Episode 2</span>The Star Gods</h3><p>A god offered them bodies that would never die. When they asked the price, it told them there was none.</p><div class="botones"><a class="boton " href="https://youtu.be/9lssxsD-n_c">Watch episode 2</a><a class="boton hueco" href="Addenda_C-002.pdf" download>Its book (PDF, 9 MB)</a></div></div></div></section>
+<section class="ep" style="--c:#18203F"><div class="ancho"><div class="vineta"><img src="ep3.webp" width="1500" height="844" loading="lazy" alt="Glowing pods hang over dark water, each with something asleep inside"></div><div><h3><span class="num">Episode 3, not out yet</span>The War in Heaven</h3><p>The Old Ones had no army, so they began to grow one.</p><div class="botones"><a class="boton hueco" href="https://www.youtube.com/@gutterwick?sub_confirmation=1">Subscribe on YouTube</a></div></div></div></section></div>
 </main>
-</body>
-</html>
+<div class="vela"><img src="vela.webp" width="1800" height="1013" loading="lazy" alt="A lit candle beside an open book on a wooden table"></div>
+<footer><div class="ancho"><p>Unofficial fan work. Not endorsed by Games Workshop. Warhammer 40,000 and all associated names are trademarks of Games Workshop Ltd. All the illustrations are original, made for this channel. Share the books as they are; please do not sell them.</p></div></footer>
+</body></html>
